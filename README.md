@@ -74,11 +74,11 @@ A modular plugin runtime and extensibility platform for .NET 10.
 ## Contribution graph
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/github-contribution-grid-snake.svg" />
-    <img alt="Animated contribution graph" src="https://raw.githubusercontent.com/5pedrowx1/5pedrowx1/output/github-contribution-grid-snake.svg" width="100%" />
-  </picture>
+  <img
+    src="https://raw.githubusercontent.com/5pedrowx1/5pedrowx1/output/github-contribution-grid-snake-dark.svg"
+    alt="Animated contribution graph"
+    width="100%"
+  />
 </div>
 
 ---
