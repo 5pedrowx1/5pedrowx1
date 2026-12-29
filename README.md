@@ -62,8 +62,8 @@ A modular plugin runtime and extensibility platform for .NET 10.
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=5pedrowx1&show_icons=true&hide_border=true&bg_color=00000000&title_color=E5E7EB&text_color=9CA3AF&icon_color=9CA3AF&ring_color=9CA3AF&include_all_commits=true" alt="GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=5pedrowx1&layout=compact&hide_border=true&bg_color=00000000&title_color=E5E7EB&text_color=9CA3AF&langs_count=8" alt="Most used languages" />
+<img height="165" src="https://github-stats-extended.vercel.app/api?username=5pedrowx1&show_icons=true&hide_border=true&bg_color=00000000&title_color=E5E7EB&text_color=9CA3AF&icon_color=9CA3AF&ring_color=9CA3AF&include_all_commits=true" alt="GitHub statistics" />
+<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=5pedrowx1&layout=compact&hide_border=true&bg_color=00000000&title_color=E5E7EB&text_color=9CA3AF&langs_count=8" alt="Most used languages" />
 
 <br/>
 
